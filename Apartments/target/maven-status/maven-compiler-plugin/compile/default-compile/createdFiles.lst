@@ -1,0 +1,5 @@
+com\apartments\controller\ApartmentsController.class
+com\apartments\entity\Apartment.class
+com\apartments\ApartmentsApplication.class
+com\apartments\repository\ApartmentRepository.class
+com\apartments\service\ApartmentService.class

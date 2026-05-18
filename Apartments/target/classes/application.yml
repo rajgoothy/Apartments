@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: Apartments
+  profiles:
+    active: dev
+server:
+  port: 8081
+  datasource:
+    url: jdbc:postgresql://localhost:5432/apartment
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+    properties:
+      hibernate:
+        format_sql: true
